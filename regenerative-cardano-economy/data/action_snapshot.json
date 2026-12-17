@@ -1,0 +1,10 @@
+{
+  "proposal_id": "gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+  "proposal_tx_hash": "e37104e95d58b59fe229fbfb14316d15f4a1784b4d96f89fddeb911f81eab119",
+  "proposal_index": 0,
+  "proposal_type": "InfoAction",
+  "proposed_epoch": 672,
+  "expiration": 679,
+  "meta_url": "ipfs://bafkreiaxcnlpyeyt6jjwyk2kogk4dtyuwtefcb3l4phir4jvedcemh4rim",
+  "meta_hash": "68e35fff05546172db47e2bf4be3cdcbe24febecda4799a2f13783ab3eaaa42d"
+}
