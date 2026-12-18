@@ -3,21 +3,21 @@
 
 **Regenerative Crusaders | Independent DRep research | Proposed treasury assessment framework | First published 18 December 2026 | Editorial revision: 18 December 2026**
 
-*For community discussion and practical testing. This research does not amend RCADA's existing governance policy, introduce new constitutional requirements or commit RCADA to supporting any proposal.*
+*Proposed assessment framework for community discussion and testing. Formal governance policy, constitutional requirements and voting decisions remain separate.*
 
 ## Purpose
 
-This paper accompanies the [RCADA 2027 Budget Strategy](2027-budget-strategy.md) and builds on the [existing RCADA DRep Governance Policy](https://brolloks.github.io/rcada-drep-votes/RCADA_GOVERNANCE_POLICY.html).
+The [2027 Budget Strategy](2027-budget-strategy.md) began with the question of how much Cardano could afford to withdraw. Reviewing the commitments behind that number raised a second question: how can the resources available today create lasting value for the ecosystem of tomorrow? This paper develops that question, building on the [existing RCADA DRep Governance Policy](https://brolloks.github.io/rcada-drep-votes/RCADA_GOVERNANCE_POLICY.html).
 
-An agreed Net Change Limit (NCL) sets the maximum withdrawal capacity for a defined period. It does not award funding or establish that a particular proposal deserves support. Each treasury withdrawal should be justified by what it is expected to deliver, at what cost, and how its value will be demonstrated.
+The NCL establishes the space within which funding decisions can be made. Individual withdrawals give that capacity a purpose. A secure network, a useful shared tool, a discovery made through research and a business serving paying customers can all strengthen Cardano in different ways. Understanding the purpose of each investment is the starting point for deciding what good funding looks like.
 
-Financial return is one form of value, not the only measure of success. Network security, shared infrastructure, public goods and well-conducted research can justify treasury expenditure without a commercial repayment obligation.
+That is the thinking behind **Protect · Invest · Reward · Regenerate**: protect essential capabilities, invest where opportunities are evidenced, reward useful delivery, and help create value that endures. Commercial returns are one possible expression of that value; security, public goods and knowledge matter in their own right.
 
 ## 1. Constitution first
 
-Every treasury funding proposal must first be assessed against the Cardano Constitution and its applicable guardrails.
+The community’s ability to make these decisions rests on the Cardano Constitution and its applicable guardrails. Those common rules establish the authority for treasury funding before RCADA considers its economic merits.
 
-Confirm the exact governance action ID and type, its authoritative on-chain anchor and supporting documents, voting deadline, and expected ratification and enactment timing. Establish which NCL applies, the remaining capacity and which version of the Constitution governs the action.
+An assessment starts with the exact action ID, type, authoritative on-chain anchor and supporting documents, voting deadline, and expected ratification and enactment timing. Establishing the applicable Constitution, NCL and remaining capacity gives the economic assessment a reliable foundation.
 
 Article II, Sections 6 and 7, sets out requirements relevant to treasury funding. Particular attention should be given to:
 
@@ -31,13 +31,13 @@ The treasury guardrails also require agreement on the NCL by more than 50% of ac
 
 Where an administrator holds ADA pending onward payment to a recipient, those funds must be held separately in auditable accounts, delegated to the predefined abstain option and not delegated to a stake pool. This administrator-specific requirement should not automatically be assumed to apply to every subsequent recipient account. [1]
 
-The potential benefits of a proposal cannot justify non-compliance with the Constitution. Where interpretation is uncertain, acknowledge the uncertainty and seek clarification from the relevant constitutional authority where feasible.
+This common foundation matters even when an opportunity is attractive: constitutional compliance comes first. Where the controlling requirements are uncertain, RCADA would record the issue and seek clarification from the relevant constitutional authority where feasible.
 
-The additional assessment principles proposed by RCADA are intended to support responsible decision-making, rather than introduce new constitutional requirements.
+The principles that follow explore how to exercise judgement within that framework.
 
 ## 2. Match the evidence to the funding purpose
 
-Different types of work require different funding arrangements. Maintaining an essential service, testing a new protocol feature and helping a business reach customers should not all be assessed against the same measures of success.
+Consider three very different uses of the treasury: maintaining a critical service, investigating a promising new protocol feature, and helping a business reach customers. Each can create value, but the evidence of success differs. A secure and reliable service, a well-documented experiment and a commercially sustainable product call for different arrangements.
 
 | Purpose | Evidence required | Funding approach |
 |---|---|---|
@@ -48,15 +48,15 @@ Different types of work require different funding arrangements. Maintaining an e
 | Commercial expansion | Evidence of external demand, competing solutions, commercial viability and additional value created | Limited grants or co-funding, with measurable outcomes and sustained adoption |
 | Investment and capital formation | Independent financial and risk assessment, ownership and beneficiary rights, legal enforceability and arrangements for financial returns | Clearly defined, limited and optional investment arrangements where justified; assess existing vehicles first |
 
-Short-term funding may be justified where incomplete historical information creates a real risk of essential services being interrupted. It still requires credible forward costs, a justified minimum funding period, audit arrangements and enforceable controls. It must not be used to avoid governance limits or include unrelated development work in an urgent funding request.
+This distinction is particularly important when essential services face interruption. A separately costed minimum service period may give the community time to resolve incomplete historical information. Credible forward costs, audit arrangements, enforceable controls and available governance capacity are prerequisites. The scope is continuity; unrelated development belongs in its own funding assessment.
 
 ## 3. Track commitments, payments and delivery separately
 
-A treasury withdrawal is not evidence that the money has been spent or that the intended work has been delivered. Similarly, an administrator's transfer to a recipient does not, by itself, establish how the funds have been used or whether a fee has been earned.
+During the research, one of the most useful distinctions was between the journey of the funds and the journey of the work. The ledger tells us when ADA leaves the treasury and moves between accounts. Contracts describe the obligations. Delivery and outcome evidence explain what those resources have achieved. Together these records let us follow an investment from authorisation to value.
 
 ![Funding, financial movements and delivered value: distinct records that must be reconciled](../assets/treasury-funding-evidence.svg)
 
-*Figure 1. Each type of evidence answers a different question. The diagram is not a mandatory sequence of payments or a claim that every programme uses an administrator.*
+*Figure 1. Three complementary records of an investment; arrangements and payment timing vary by programme.*
 
 RCADA proposes recording each funding action once, with a clear record of:
 
@@ -67,21 +67,21 @@ RCADA proposes recording each funding action once, with a clear record of:
 - **Returns:** refunds, recovered investment principal, realised net profits and receipts into the protocol treasury, with transaction references where relevant.
 - **Evidence:** observation date, source, independent assurance, outstanding discrepancies and the next decision required.
 
-Record balances at a specific date separately from movements during a reporting period, and distinguish gross from net amounts. Counting the same funds at each stage of a transfer would overstate expenditure. A balance held by an administrator or investment vehicle is not a receipt into the protocol treasury.
+A coherent picture emerges by reconciling balances at a date with movements over a period, and gross amounts with net expenditure. For instance, the same ADA can pass through several accounts on its way to a supplier. Counting each transfer as expenditure would exaggerate cost; a balance in an administrator or investment vehicle remains distinct from a receipt into the protocol treasury.
 
-Separate refunds of unused or unearned funds and currency-conversion surpluses from repayment of commercial principal and realised profit. Where information is unavailable, record it as unknown rather than zero; where records disagree, investigate the difference rather than averaging them. Do not assume unused balances can be redirected to another programme without authority, or that refunds automatically restore available capacity under the agreed NCL.
+The same care applies to returns. Currency-conversion surpluses, refunds, recovered principal and realised profit tell different economic stories. Unavailable data are recorded as unknown and discrepancies remain open until reconciled. Reuse of unused balances requires authority, and the effect of any refund on NCL capacity depends on the applicable agreement.
 
 ## 4. Reward delivery and demonstrable outcomes
 
 **Qualify → Deliver → Verify outcomes → Reward exceptional performance → Check lasting benefits.**
 
-Before funding is approved, agree the starting point for measuring results, targets, measurement period, acceptance criteria, audit rights and maximum total funding. Base compensation must be commercially realistic.
+Once delivery and expenditure can be followed, a further opportunity appears: could the way funding is structured encourage lasting outcomes? The starting point is a commercially realistic base payment and agreement in advance on baselines, targets, measurement periods, acceptance criteria, audit rights and maximum exposure.
 
-Rewards should reflect additional benefits that can reasonably be attributed to the funded work. They should not be earned solely through an increase in ADA price, self-funded transactions, artificial trading activity or market-wide increases in total value locked (TVL). For security and core maintenance, assess compliance with service and technical requirements rather than reward the absence of reported incidents.
+The useful test is additional value that can reasonably be linked to the funded work. ADA price changes, self-funded transactions, artificial trading and market-wide TVL growth can make a programme appear successful independently of its contribution. For core maintenance and security, conformance with service and technical requirements offers a more meaningful measure than the absence of reported incidents.
 
-Research should be assessed on the quality of its methods and agreed deliverables. Well-conducted research that produces unfavourable or inconclusive findings can still be valuable. This is different from failing to carry out the agreed work or failing to provide the required evidence.
+Research offers another example. A carefully conducted experiment may reveal that a promising idea is unworkable, and that knowledge can save Cardano from costly mistakes. The quality of the methods and agreed deliverables therefore matters even when findings are unfavourable or inconclusive. Accountability concerns whether the agreed work was carried out and documented.
 
-For commercial adoption, look for independently verifiable paying external customers, continued usage, additional net revenue and the cost of achieving lasting outcomes. Where practical, compare results with what would reasonably have occurred without the funding. Consider related-party activity, rebates and other incentives when assessing the risk of manipulation. Paying less in rewards than the gross transaction fees generated does not, on its own, establish that the activity is genuine or that the treasury benefits.
+For commercial adoption, the picture is different: independently verifiable paying external customers, continued usage, additional net revenue and the cost of achieving lasting outcomes offer useful measures. Comparison with what might otherwise have occurred helps establish the programme’s contribution. Related-party activity, rebates and other incentives need examination; gross fees alone cannot establish genuine demand or a net treasury benefit.
 
 ### An illustrative funding arrangement
 
@@ -97,21 +97,21 @@ Consider a programme with a maximum funding amount of 5 million ADA. One possibl
 
 ![Illustrative capped performance funding split](../assets/treasury-performance-example.svg)
 
-*Figure 2. A proposed design to test, not a programme award, mandatory funding split or estimate of actual audit costs.*
+*Figure 2. Illustrative allocation for testing the performance funding design.*
 
 <!-- rcada-widget:performance-funding -->
 
-The 10% allowance for audit and verification is illustrative, not a constitutional requirement or a universal minimum. The amount must be sufficient to cover the applicable audit and verification requirements; otherwise the funding arrangement or scope should be revised before approval. Unused funds are not automatically payable to the supplier. No bonus may take total expenditure beyond the approved maximum.
+The example reserves 10% for audit and verification. Actual assurance costs and applicable requirements determine what a programme needs, so this percentage is a design sensitivity rather than a prescribed minimum. The agreed scope and total cap govern payments, including any bonus. Unused funding remains subject to the return and release terms.
 
-Agree actual performance thresholds and any additional compensation required for accepting performance risk after testing the market and obtaining assurance costs. Withholding part of a payment for 180 days is one possible way to verify lasting results, but only where the activity and contract justify it.
+Market testing can help establish realistic thresholds and compensation for supplier risk. For activities where lasting usage can be measured, a 180-day retention period could help verify whether benefits persist beyond an initial incentive; the contract and activity determine whether this is suitable.
 
-To test the approach, compare similar projects funded through conventional milestones with those funded partly through verified outcomes, within existing authorised programmes. Include audit, administration and supplier risk costs. Continue or expand the approach only where independent evidence shows better lasting outcomes per net ADA spent, without reducing accessibility, quality or security. Do not introduce incentives simply to conform to a framework.
+The question is whether this design produces more lasting value for the same resources. RCADA proposes comparing comparable projects funded through ordinary milestones and verified outcomes within existing authorised programmes, including audit, administration and supplier risk costs. Better independently evidenced results per net ADA spent, with accessibility, quality and security preserved, would support further use. Ordinary funding remains a good option wherever it works better.
 
 ## 5. Recover capital where commercially appropriate
 
-For projects capable of generating commercial returns, consider voluntary recovery terms where they are fair, proportionate and likely to improve value compared with a conventional grant. Small grants, public goods and ordinary maintenance should not carry unnecessary commercial obligations. Not every builder should be required to give up equity or pay royalties.
+There is a further possibility when treasury-supported work creates enduring commercial value. A fair, voluntary recovery arrangement could allow some of that value to support future opportunities. Its merit depends on how it compares with conventional grants, private capital and the costs and risks of recovery. Small grants, public goods and maintenance are often better served by ordinary funding; equity and royalties are options for appropriate projects, not universal requirements.
 
-The following matters should be agreed and subjected to legal review before establishing a commercial recovery arrangement.
+The design of such an arrangement matters as much as its ambition. The following matters require agreement and legal review before funds are committed.
 
 | Requirement | Matters to define |
 |---|---|
@@ -128,27 +128,27 @@ An illustrative threshold of $250,000 for considering these arrangements could b
 
 ## 6. Report investment performance clearly
 
-Evaluate existing investment vehicles before proposing a new vehicle or another funding tranche. Report aggregate capital withdrawn, contracted, converted and invested; amounts not yet drawn; fees and other expenses; independently assessed net asset value; realised proceeds; recovered principal; profit; co-investment and actual receipts into the protocol treasury.
+Cardano already has investment structures worth learning from. Before considering another vehicle or tranche, a clear financial picture would show capital withdrawn, contracted, converted and invested; undrawn amounts; fees and expenses; independently assessed net asset value; realised proceeds; recovered principal; profit; co-investment; and actual protocol treasury receipts.
 
-Show amounts in their original currency and their actual ADA-equivalent transaction values. Keep realised results separate from estimated valuations and the number of deals being considered. Where deal information is confidential, independent assurance can provide verification without requiring all details to be made public.
+Reporting in original currency and actual ADA-equivalent transaction values helps make results comparable. Realised results, valuation estimates and potential deals occupy separate parts of the picture. Independent assurance can verify confidential deal information while respecting legitimate confidentiality.
 
-Compare net cash flows with benchmarks appropriate to the investment's currency and duration, the opportunity cost of retaining ADA and the wider benefits created for Cardano. For example, a short-term government bill yield does not establish a guaranteed return over several years. Do not include projected investment returns in the treasury's baseline funding capacity without reliable evidence of realised returns.
+What matters is the economic result over time. Comparable currency- and duration-appropriate benchmarks, the alternative of retaining ADA and the wider benefits for Cardano provide useful perspectives. A short-term government bill yield, for example, cannot establish a multi-year return. Baseline treasury funding capacity therefore relies on evidenced realised returns rather than projected proceeds.
 
 Reporting twice a year, with annual independent valuation and assurance, may be proportionate for longer-term investments. More frequent reporting may be needed for milestones, custody or an upcoming funding decision.
 
 ## 7. Protect purchasing power
 
-When an approved obligation is priced in fiat currency, consider matching the amount and timing of ADA conversion to the actual payment obligations under documented administrator terms. Compare staged conversion, stable-value instruments and retaining ADA.
+The budget research also showed how much an ADA price movement can change the cost of the same fiat-denominated service. Matching the amount and timing of conversion to actual approved obligations under documented administrator terms is one possible response. Staged conversion, stable-value instruments and retaining ADA each involve trade-offs.
 
-Assess price volatility, the risk of a stable-value asset losing its peg, liquidity, custody, counterparty exposure, interest and opportunity cost. Reconcile any currency-conversion surplus and contractual refunds. The purpose is to protect the purchasing power needed to meet approved obligations, not to mandate speculative diversification of the protocol treasury.
+Price volatility, depeg risk, liquidity, custody, counterparty exposure, interest and opportunity cost all affect that choice. Reconciliation of conversion surpluses and contractual refunds completes the picture. The aim is reliable purchasing power for agreed obligations, within existing authority.
 
 ## 8. Make and record the governance decision
 
-A treasury funding assessment should establish whether the proposal is constitutionally compliant, necessary, affordable and capable of delivering demonstrable value. It should also consider what happens if the proposal is not funded.
+These questions come together when a DRep considers a withdrawal: does it meet the Constitution, serve a necessary purpose, fit within available resources and offer demonstrable value? A balanced assessment also considers what the ecosystem would experience if funding were declined.
 
 ![Proposed treasury assessment: Constitution, evidence, governance judgement and accountability](../assets/treasury-assessment-process.svg)
 
-*Figure 3. The proposed assessment process supports judgement; it is not a mechanical voting rule or a substitute for the Constitution.*
+*Figure 3. An evidence-led approach to governance judgement, grounded in the Constitution.*
 
 | Assessment | Proposed approach |
 |---|---|
@@ -159,11 +159,11 @@ A treasury funding assessment should establish whether the proposal is constitut
 | Delivery and accountability | Verify responsibilities, safeguards, milestones, independent evidence, return terms and conflicts of interest |
 | Decision | Prepare a reasoned Yes, No or Abstain recommendation for the operator's approval, without implying that conditions change the on-chain vote |
 
-RCADA does not propose a universal numerical score. A proposal cannot compensate for a material constitutional failure by scoring highly on other criteria.
+The aim is reasoned judgement rather than a universal numerical score. Material constitutional failure cannot be offset by a high assessment of economic merit.
 
 A Yes recommendation requires sufficient justification, including affordability, risks and applicable constitutional compliance. A material constitutional failure or unacceptable cost, risk or lack of necessity may justify No. Abstain can express that a proposal has reasonable intent but insufficient evidence or an unsuitable governance design to justify support. It is not a substitute for identifying a substantive constitutional objection. Consider how each vote operates under the applicable voting rules.
 
-Missing evidence is not, by itself, proof of misuse or non-compliance. An on-chain Yes cannot impose conditions absent from the proposal or enforceable arrangements. Support does not end the need for accountability and independent review; renewal is a new decision.
+Evidence gaps deserve investigation before drawing conclusions about compliance or use of funds. The on-chain vote expresses the decision on the proposal as written; enforceable terms are needed for any conditions. Accountability continues after approval, and renewal creates a fresh opportunity for assessment.
 
 The separate [RCADA DRep vote archive](https://github.com/Brolloks/rcada-drep-votes) records decisions. A vote is recorded as committed only when confirmed by on-chain evidence. This research repository does not record or announce uncast votes.
 
@@ -171,9 +171,9 @@ RCADA proposes monitoring the withdrawal and commitment register each epoch wher
 
 ## Proposed implementation
 
-Start with existing administrator reporting and voluntary common templates rather than establishing another reporting institution. Test the proposed commitment register on selected existing projects, check it against source records and assess both the completeness of reconciliation and the reporting effort required.
+The natural place to begin is the reporting that administrators already produce. Voluntary common templates and a trial of the commitment register on selected existing projects could reveal whether reconciliation improves without disproportionate reporting effort.
 
-Where existing authorised funding and contractual arrangements permit, test the proposed performance and commercial recovery approaches. Retain ordinary grants where they deliver better value. Review the results and refine the methods before adopting any new formal policy. The accompanying [assessment and reporting worksheet](../data/treasury-funding-principles/assessment-and-reporting-worksheet.md) provides a practical starting point.
+Within existing authorised funding and contracts, performance and commercial recovery pilots could test the value of these ideas. Conventional grants remain appropriate where they perform better. The [assessment and reporting worksheet](../data/treasury-funding-principles/assessment-and-reporting-worksheet.md) is a practical starting point; the results of testing would inform any future policy decision. The companion [Towards a Regenerative Cardano Economy](towards-a-regenerative-cardano-economy.md) considers what these approaches could collectively contribute to Cardano’s longer-term economic resilience.
 
 ## Constitutional reference
 
