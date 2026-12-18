@@ -1,0 +1,120 @@
+{
+  "observation_date": "2026-12-17",
+  "opening_treasury_m": 1448,
+  "epoch635_reserve_ada": 6327972211,
+  "epoch636_reserve_ada": 6317537685,
+  "epoch655_reserve_ada": 6126859027,
+  "epoch635_treasury_addition_ada": 3820196,
+  "annual_gross_fee_proxy_ada": 3300000,
+  "illustrative_treasury_share": 0.2,
+  "annual_epochs": 73,
+  "start_epoch": 683,
+  "price_usd": 0.125,
+  "annual_usd_cost_growth": 0.03,
+  "model_caveat": "Historical empirical reserve-scaled inflow calibration from total epoch treasury addition plus a separate fee proxy; potential overlap of fee receipts in calibration, not a protocol-exact forecast. Retained for reproduction, no extra fee revenue credited to the reported pathways.",
+  "historical_balance_m": {
+    "epoch601": 1656.7,
+    "epoch674": 1448.13
+  },
+  "royalty_example": {
+    "grants_m_ada": 10,
+    "administration_m_ada": 0.5,
+    "annual_qualifying_revenue_m_ada_per_project": [
+      0,
+      1,
+      5
+    ],
+    "counts": {
+      "downside": [
+        6,
+        3,
+        1
+      ],
+      "base": [
+        4,
+        4,
+        2
+      ],
+      "upside": [
+        2,
+        4,
+        4
+      ]
+    },
+    "annual_rate": 0.04,
+    "cap_per_award_multiple": 1.5,
+    "discount_rate": 0.1,
+    "horizon_years": 8,
+    "year_one_receipts": 0
+  },
+  "equity_example": {
+    "seed": 20261217,
+    "simulations": 20000,
+    "companies": 60,
+    "commitment": 75,
+    "invested": 61.5,
+    "capital_first": 67.5,
+    "carry": 0.2,
+    "terminal_year": 8,
+    "mix": {
+      "downside": [
+        0.65,
+        0.25,
+        0.08,
+        0.02
+      ],
+      "base": [
+        0.55,
+        0.25,
+        0.15,
+        0.05
+      ],
+      "upside": [
+        0.45,
+        0.25,
+        0.2,
+        0.1
+      ]
+    },
+    "benchmark_annual_assumption": 0.043,
+    "description": "Hypothetical model; single terminal distribution assumption; risk and duration not equivalent to a short bill. Optional NumPy reproduction."
+  },
+  "performance_example_m_ada": {
+    "base": 3,
+    "outcomes": 0.8,
+    "exceptional": 0.7,
+    "verification": 0.5
+  },
+  "strategy_kpi": {
+    "annual_transactions": 324000000,
+    "average_fee_ada": 0.05,
+    "illustrative_treasury_share": 0.2
+  },
+  "sources": [
+    {
+      "title": "Cardano supply epoch 635",
+      "url": "https://cardano.org/insights/supply/?epoch=635",
+      "role": "Reserve and treasury addition calibration, captured 17 Dec"
+    },
+    {
+      "title": "Cardano supply epoch 636",
+      "url": "https://cardano.org/ja/insights/supply/",
+      "role": "Historical reserve observation; current page may differ"
+    },
+    {
+      "title": "Historical reserve and fee report",
+      "url": "https://cryptonews.com/news/cardano-news-transaction-fees-reward-gap/",
+      "role": "Secondary epoch 655 reserve and annual fee proxy; captured 17 Dec"
+    },
+    {
+      "title": "Cardano 2030 framework",
+      "url": "https://product.cardano.intersectmbo.org/vision/strategy-2030/",
+      "role": "KPI assumptions and approval status; rechecked 18 Dec"
+    },
+    {
+      "title": "Cardano 2030 endorsement context",
+      "url": "https://www.intersectmbo.org/news/cardano-2030-an-info-action-to-validate-shared-direction",
+      "role": "Info Action endorsement of direction, not binding roadmap"
+    }
+  ]
+}

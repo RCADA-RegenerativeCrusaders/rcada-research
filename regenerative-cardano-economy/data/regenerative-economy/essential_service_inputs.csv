@@ -1,0 +1,9 @@
+programme,nature,monthly_usd_proxy,annual_months,source_ids,basis,observation_date
+IO & Ensurable Systems: Cardano Maintenance Initiative,essential_maintenance,1070000,12,S51;S53,Historical reported contract-rate proxy; not forward quote,2026-12-17
+Intersect: governance coordination and technical stewardship,governance_stewardship,488461.53846153844,12,S51;S66,Historical proposal rate; not verified annual contract,2026-12-17
+Cardano Critical Integrations V2,essential_recurring_licence,479166.6666666667,12,S51;S67,Historical proposal rate; not verified annual contract,2026-12-17
+"TxPipe maintenance: Dolos, UTxO RPC, Pallas, Oura",essential_maintenance,43260.0,12,S51;S52,Historical proposal rate; not verified annual contract,2026-12-17
+Hardware Wallet Maintenance 2026,essential_security,26219.199999999997,12,S51;S52,Historical proposal rate; not verified annual contract,2026-12-17
+MLabs Plutarch maintenance 2026,essential_maintenance,23254.92,12,S51;S52,Historical proposal rate; not verified annual contract,2026-12-17
+Pebble and ecosystem maintenance (TypeScript core),essential_maintenance,92000.0,12,S51,Historical proposal rate; not verified annual contract,2026-12-17
+Daedalus maintenance 2026-2027,essential_maintenance,35706.659999999996,12,S51,Historical proposal rate; not verified annual contract,2026-12-17

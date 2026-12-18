@@ -1,0 +1,264 @@
+{
+  "observation_date": "2026-12-17",
+  "method": "Field-limited transcription from captured public Koios and proposal records, not a new live ledger query. Anchor hashes recomputed on captured original bytes; originals remain at the listed IPFS URIs. No custody output is treated as expenditure.",
+  "actions": [
+    {
+      "programme": "PRIME",
+      "action_id": "gov_action122wue2k65qq8gmpz795z2axt8apka6ay6xt3pwg8jxj5yfkujmtsqvlfpu7",
+      "proposed_epoch": 642,
+      "ratified_epoch": 649,
+      "enacted_epoch": 650,
+      "withdrawal_lovelace": 120000000000000,
+      "anchor_uri": "ipfs://bafkreieaerpnfvjblld4pywite3rbfxkebf2fvlacerklrdmsfvp4kvui4",
+      "anchor_blake2b_256": "1ac5c12a6b09d68d6602d79df4ea82e92f1c15dc306a31c320fd546b4b7ad690",
+      "captured_anchor_blake2b_256": "1ac5c12a6b09d68d6602d79df4ea82e92f1c15dc306a31c320fd546b4b7ad690",
+      "source": "https://api.koios.rest/api/v1/proposal_list",
+      "observation_date": "2026-12-17"
+    },
+    {
+      "programme": "Orion",
+      "action_id": "gov_action13qr78nhrhetywapvx2wpm63y9uxpc2dc45zsu9gkncasxqhuhltqqqfu32x",
+      "proposed_epoch": 618,
+      "ratified_epoch": 623,
+      "enacted_epoch": 624,
+      "withdrawal_lovelace": 50000000000000,
+      "anchor_uri": "ipfs://QmPXYnQ65EuKCVPrWfDqFZmiF8Y4PzxZ87XrGs6UaMkNru",
+      "anchor_blake2b_256": "6dbc26337a16d950ae3704b0f88ed1e39b8aceb6a28d497ce73c357340d45d90",
+      "captured_anchor_blake2b_256": "6dbc26337a16d950ae3704b0f88ed1e39b8aceb6a28d497ce73c357340d45d90",
+      "source": "https://api.koios.rest/api/v1/proposal_list",
+      "observation_date": "2026-12-17"
+    },
+    {
+      "programme": "Eternl v2",
+      "action_id": "gov_action1lwudrf9g66mzlrxhq62y5pvzhzzv9wgps7u04kne202udge7kknsqlgmhse",
+      "proposed_epoch": 637,
+      "ratified_epoch": 644,
+      "enacted_epoch": 645,
+      "withdrawal_lovelace": 2350000000000,
+      "anchor_uri": "ipfs://QmQ6cDaLLeBMnf1zio7Xn8jV8uTUk68tPirx5uKH6HLr3L",
+      "anchor_blake2b_256": "8021a950826f251399495e5d370c4998723dd7dca2457b06c15ef218ba93df6a",
+      "captured_anchor_blake2b_256": "8021a950826f251399495e5d370c4998723dd7dca2457b06c15ef218ba93df6a",
+      "source": "https://api.koios.rest/api/v1/proposal_list",
+      "observation_date": "2026-12-17"
+    }
+  ],
+  "transactions": [
+    {
+      "programme": "PRIME",
+      "tx_hash": "ca3f7b243232049388f548a27bd3a89c47d84b9014aaa0f8dd7759fea515cd6c",
+      "epoch": 657,
+      "field": "output.value",
+      "value_lovelace": 119040000000000,
+      "meaning": "Project custody funding",
+      "source": "https://api.koios.rest/api/v1/tx_info",
+      "explorer": "https://cexplorer.io/tx/ca3f7b243232049388f548a27bd3a89c47d84b9014aaa0f8dd7759fea515cd6c",
+      "observation_date": "2026-12-17"
+    },
+    {
+      "programme": "PRIME",
+      "tx_hash": "ca3f7b243232049388f548a27bd3a89c47d84b9014aaa0f8dd7759fea515cd6c",
+      "epoch": 657,
+      "field": "output.value",
+      "value_lovelace": 960000000000,
+      "meaning": "Reserve custody funding; purpose not established",
+      "source": "https://api.koios.rest/api/v1/tx_info",
+      "explorer": "https://cexplorer.io/tx/ca3f7b243232049388f548a27bd3a89c47d84b9014aaa0f8dd7759fea515cd6c",
+      "observation_date": "2026-12-17"
+    },
+    {
+      "programme": "PRIME",
+      "tx_hash": "e1a104816c5958902b589de72f60df493f021e0842be1da1388c3902b0329988",
+      "epoch": 657,
+      "field": "output.value",
+      "value_lovelace": 12000000000000,
+      "meaning": "Supplier custody release",
+      "source": "https://api.koios.rest/api/v1/tx_info",
+      "explorer": "https://cexplorer.io/tx/e1a104816c5958902b589de72f60df493f021e0842be1da1388c3902b0329988",
+      "observation_date": "2026-12-17"
+    },
+    {
+      "programme": "PRIME",
+      "tx_hash": "b65c86e525de8a28b15059f1c45b28e3f7bbdff78c42ddf6f5ee9420568d8f61",
+      "epoch": 668,
+      "field": "output.value",
+      "value_lovelace": 106800000000000,
+      "meaning": "Supplier custody release",
+      "source": "https://api.koios.rest/api/v1/tx_info",
+      "explorer": "https://cexplorer.io/tx/b65c86e525de8a28b15059f1c45b28e3f7bbdff78c42ddf6f5ee9420568d8f61",
+      "observation_date": "2026-12-17"
+    },
+    {
+      "programme": "PRIME",
+      "tx_hash": "7bb6dd050bfd0274687f73bab2fbb9545a045914f577463aae86c58987606c22",
+      "epoch": 669,
+      "field": "output.value",
+      "value_lovelace": 106800000000000,
+      "meaning": "Onward custody transfer; not an additional release",
+      "source": "https://api.koios.rest/api/v1/tx_info",
+      "explorer": "https://cexplorer.io/tx/7bb6dd050bfd0274687f73bab2fbb9545a045914f577463aae86c58987606c22",
+      "observation_date": "2026-12-17"
+    },
+    {
+      "programme": "Eternl v2",
+      "tx_hash": "d7b5074fe5670a701e58392b77d51569fca8d32163d211553a2bd00829344e11",
+      "epoch": 646,
+      "field": "treasury_donation",
+      "value_lovelace": 70346000000,
+      "meaning": "Protocol treasury donation; exact accounting classification provisional",
+      "source": "https://api.koios.rest/api/v1/tx_info",
+      "explorer": "https://cexplorer.io/tx/d7b5074fe5670a701e58392b77d51569fca8d32163d211553a2bd00829344e11",
+      "observation_date": "2026-12-17"
+    }
+  ],
+  "proposal_terms": {
+    "Orion": {
+      "initial_allocation_ada": 50000000,
+      "overall_cap_ada": 175000000,
+      "hypothetical_second_tranche_max_ada": 85000000,
+      "profit_split_percent": [
+        80,
+        20
+      ],
+      "status": "Terms in captured approved proposal; executed rights and deployment not verified"
+    },
+    "PRIME": {
+      "proposal_pdf_uri": "ipfs://bafkreia7aqyzjyydj6a6qtpopasbj5z46rlghvjpwlxblspapjtxj6ykge",
+      "proposal_pdf_sha256": "1f043194e3034f81e84dee782414f73cf45663d52fb2ee15c9e07a6774fb0a31",
+      "oversight_report_sha256": "5789475ad522302b3d5901fae7aac09c16f22ec117f2b96a5b1be88788ba9b83",
+      "status": "90-day report final draft; November cutoff; no subsequent Phase 3 decision established as of snapshot"
+    },
+    "Eternl v2": {
+      "status": "Donation field verified in captured transaction; conversion-surplus interpretation provisional, not commercial recovery"
+    }
+  },
+  "sources": [
+    {
+      "title_or_description": "PRIME governance action metadata",
+      "author_or_publisher": "AlphaGrowth",
+      "url": "ipfs://bafkreieaerpnfvjblld4pywite3rbfxkebf2fvlacerklrdmsfvp4kvui4",
+      "publication_date": "2026-07",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified primary document"
+    },
+    {
+      "title_or_description": "AlphaGrowth Cardano PRIME Full Proposal (18 pp.)",
+      "author_or_publisher": "AlphaGrowth (Colligan, Waisanen, Pilley)",
+      "url": "ipfs://bafkreia7aqyzjyydj6a6qtpopasbj5z46rlghvjpwlxblspapjtxj6ykge",
+      "publication_date": "2026-06",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified primary document"
+    },
+    {
+      "title_or_description": "Cardano PRIME OG First 90 Days (final draft) — covers 19 Aug–16 Nov 2026",
+      "author_or_publisher": "Cardano PRIME Operating Group (via DRep Council)",
+      "url": "https://drepcouncil.org/?doc=8de7c237-8ded-4490-9f91-1a9165145621&view=g%3Aalpha-growth-ogs%3Adocuments",
+      "publication_date": "2026-12-10 07:12 GMT",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified primary document"
+    },
+    {
+      "title_or_description": "PRIME project funding (fund event): 119,040,000 to project contract; 960,000 to reserve contract",
+      "author_or_publisher": "Intersect (Sundae treasury contracts)",
+      "url": "https://cexplorer.io/tx/ca3f7b243232049388f548a27bd3a89c47d84b9014aaa0f8dd7759fea515cd6c",
+      "publication_date": "2026-09-23 14:13:48 BST",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified on-chain"
+    },
+    {
+      "title_or_description": "PRIME M1.1 withdrawal: 12,000,000 ADA to supplier address",
+      "author_or_publisher": "Intersect",
+      "url": "https://cexplorer.io/tx/e1a104816c5958902b589de72f60df493f021e0842be1da1388c3902b0329988",
+      "publication_date": "2026-09-25 00:36:27 BST",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified on-chain"
+    },
+    {
+      "title_or_description": "PRIME M1.2 withdrawal: 106,800,000 ADA to supplier; 240,000 retained",
+      "author_or_publisher": "Intersect",
+      "url": "https://cexplorer.io/tx/b65c86e525de8a28b15059f1c45b28e3f7bbdff78c42ddf6f5ee9420568d8f61",
+      "publication_date": "2026-11-17 05:43:08 GMT",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified on-chain"
+    },
+    {
+      "title_or_description": "Multisig to BitGo receive address: 106,800,000 ADA",
+      "author_or_publisher": "Cardano Prime multisig",
+      "url": "https://cexplorer.io/tx/7bb6dd050bfd0274687f73bab2fbb9545a045914f577463aae86c58987606c22",
+      "publication_date": "2026-11-21 23:02 GMT",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified on-chain"
+    },
+    {
+      "title_or_description": "Cardano x Draper Dragon: Orion Fund (gov_action13qr78nhrhetywapvx2wpm63y9uxpc2dc45zsu9gkncasxqhuhltqqqfu32x), 50M ADA",
+      "author_or_publisher": "Arouet Holdings / Koios",
+      "url": "https://app.cgov.io/governance/gov_action13qr78nhrhetywapvx2wpm63y9uxpc2dc45zsu9gkncasxqhuhltqqqfu32x",
+      "publication_date": "2026-03-12 (proposed epoch 618); enacted epoch 624",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified on-chain"
+    },
+    {
+      "title_or_description": "Orion Fund governance action metadata (full rationale incl. waterfall, 175M cap, Arouet)",
+      "author_or_publisher": "Arouet Holdings Directors N.M. and D.M.",
+      "url": "ipfs://QmPXYnQ65EuKCVPrWfDqFZmiF8Y4PzxZ87XrGs6UaMkNru",
+      "publication_date": "2026-03-12",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified primary document"
+    },
+    {
+      "title_or_description": "Cardano x Draper Dragon: Orion Fund - FAQ",
+      "author_or_publisher": "Cardano Forum (CF / Draper Dragon)",
+      "url": "https://forum.cardano.org/t/cardano-x-draper-dragon-orion-fund-faq/153797",
+      "publication_date": "2026-03",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Primary statement"
+    },
+    {
+      "title_or_description": "Orion Fund 2026 Year-End Update",
+      "author_or_publisher": "Orion Fund / Draper Dragon",
+      "url": "https://orion.draperdragon.com/orion-fund-2026-report",
+      "publication_date": "2026-12-14",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Primary statement"
+    },
+    {
+      "title_or_description": "Eternl: Path to Sustainability - v2 (gov_action1lwudrf9g66mzlrxhq62y5pvzhzzv9wgps7u04kne202udge7kknsqlgmhse), 2,350,000 ADA",
+      "author_or_publisher": "Eternl / Koios",
+      "url": "https://adastat.net/governances/gov_action1lwudrf9g66mzlrxhq62y5pvzhzzv9wgps7u04kne202udge7kknsqlgmhse",
+      "publication_date": "2026-06-16 (proposed epoch 637); enacted epoch 645",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified on-chain"
+    },
+    {
+      "title_or_description": "Eternl Path to Sustainability v2 metadata",
+      "author_or_publisher": "Eternl (Tastenkunst GmbH)",
+      "url": "ipfs://QmQ6cDaLLeBMnf1zio7Xn8jV8uTUk68tPirx5uKH6HLr3L",
+      "publication_date": "2026-06-16",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified primary document"
+    },
+    {
+      "title_or_description": "Eternl: An update to our proposal, 2027 plans, and 'Pro for everyone'",
+      "author_or_publisher": "@eternlwallet",
+      "url": "https://x.com/eternlwallet/status/2132380943549661566",
+      "publication_date": "2026-12-14 07:43 GMT",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Primary statement"
+    },
+    {
+      "title_or_description": "Eternl reply: '*2,280,000 ADA… refunded 70k ADA back to the treasury'",
+      "author_or_publisher": "@eternlwallet",
+      "url": "https://x.com/eternlwallet/status/2132556398546637136",
+      "publication_date": "2026-12-14 19:20 GMT",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Primary statement"
+    },
+    {
+      "title_or_description": "Eternl 70,346 ADA treasury_donation ('Eternl Treasury 2026 to Cardano Treasury')",
+      "author_or_publisher": "Eternl",
+      "url": "https://adastat.net/transactions/d7b5074fe5670a701e58392b77d51569fca8d32163d211553a2bd00829344e11",
+      "publication_date": "2026-08-02 08:12:22 BST",
+      "observation_date": "2026-12-17",
+      "evidence_tier": "Verified on-chain"
+    }
+  ]
+}
