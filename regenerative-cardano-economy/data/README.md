@@ -1,23 +1,5 @@
-# Evidence and calculation method — 2027 Budget Strategy
+# Data
 
-**Observation date: 17 December 2026.** This is a curated, limited historical evidence and modelling annex, not a live ledger or an audited procurement schedule. The public URLs are source pointers; a link does not establish that its latest contents equal the captured observation. The underlying research reviewed proposer materials, public contract index snapshots and captured Koios records. Some original contract pages were only accessible as indexed excerpts. No legal agreements, supplier quotes or future renewal decisions are certified here.
+This directory is intended for approved public research datasets and supporting calculations. Include source references, observation dates, units, assumptions and reproducible methods as applicable.
 
-## Reproduce the arithmetic
-
-Run `python reproduce.py` from this directory (Python 3 standard library only). `renewal_inputs.csv` lists the selected programme proxies and their source IDs; `source_register.csv` resolves those IDs. Historical inputs and estimates are distinguished in the data. The model sums the USD proxies, divides by the scenario ADA/USD price, then adds 2.3175M ADA per hypothetical Mithril quarter (three in the central timing test; four in the alternative). A separate 25–50M allowance tests unknown requirements, not another funding allocation. The alternative IO annual proxy uses the original proposal rate rather than the reported monthly contract-rate proxy; the historical source values are rounded. The high-case adjustment used in the model is $7.043081375M. Several historical USD comparators were estimated from ADA at $0.24 rather than directly quoted; Amaru uses a draft proposal. No identified balance or possible saving has been deducted.
-
-`budget_sensitivity.csv` records the existing scenarios, including the four-quarter test. Differences of a few lovelace or rounded decimal places arise from the historical model's rounding of per-domain totals. `allocation.csv` is a separate indicative functional distribution: a ceiling, not an obligation to spend. The conditional 34M is inside the 500M. The 25–50M sensitivity must not be added on top of the Circle as another entitlement.
-
-## Historical withdrawals
-
-`historical_withdrawals.csv` is a field-limited extract of a captured [Koios proposal list](https://api.koios.rest/api/v1/proposal_list); action IDs permit independent inspection. The historical population is the captured list, not a guarantee of completeness. Sum withdrawal lovelace once per action; filter by enactment epoch. This reproduces the historical 40 and 30 action counts. The calculation does not settle allocation to a particular NCL where ratification and enactment fall on different sides of its boundary. The proposer’s [10 December explanation](https://intersectmbo.org/a-net-change-limit-proposal-for-2027/) assigns open proposals by the limit in force at ratification. Both dates are retained. Do not interpret returns as automatic replenishment of the cap.
-
-`action_snapshot.json` records the exact action identifier, type, indexed expiry epoch and anchor reference from the captured list. The anchor bytes and effective voting stake have not been independently refreshed. No vote tally is published. The [Constitution](https://cardano.org/constitution/) and [indexed proposal](https://dreptalk.com/t/2027-net-change-limit-ncl-and-domain-spending-allocations-ec66897e/) are the governing-text references; the exact enacted anchor and live ledger must be checked before a vote.
-
-## Continuity and income assumptions
-
-The December balance proxy is 1,448M ADA; assumed total annual inflow is 245M ADA (the prior reserve-mechanics model; a scenario, not a forecast). Intersect's explainer estimates ~260M. Net draw = withdrawals minus inflow; closing balance = opening balance minus net draw. No additional receipts are credited. The no-replacement example subtracts 2.3175M Mithril, 0.6M Mesh, 24.995775M Global Events and 3.12M Republic from 42.604371M indicative headroom; these are historical pending-request amounts, not approved enactments. See the [indexed governance review](https://dreptalk.com/governance-review/epochs-668-672/) and [Republic request](https://dreptalk.com/t/withdraw-3-120-000-ada-for-republic-integration-wallet-token-731900a2/). IO bridge assumes $1.07M/month, no extra costs; not a supplier offer. No constitutional conclusion about a period without an agreed limit is asserted.
-
-## Limits on interpretation
-
-The estimates are neither a comprehensive budget nor an empirical confidence interval. Scope, overlapping responsibilities, FX reserves, actual contract liabilities, future renewal periods, and missing essential costs remain unresolved. Historical comparisons do not establish expenditure, wrongdoing, or reusable balances. All proposals remain subject to separate governance decisions and applicable constitutional safeguards.
+No datasets have been released here yet.
